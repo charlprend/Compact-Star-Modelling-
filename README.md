@@ -11,11 +11,15 @@ and document the development of the project.
 
 ## Current objectives
 
-- Develop the required mathematical and computational methods
-- Model degenerate matter and its equation of state
-- Reproduce selected results from Sagert et al.
-- Progress towards numerical models of compact star structure
-- Document assumptions, limitations and problems encountered
+Develop the required mathematical and computational methods
+
+Model degenerate matter and its equation of state
+
+Reproduce selected results from Sagert et al.
+
+Progress towards numerical models of compact star structure
+
+Document assumptions, limitations and problems encountered
 
 ## Repository Structure
 
@@ -31,16 +35,59 @@ and document the development of the project.
 
 ## Work Completed So Far
 
-- Derived and implemented electron degeneracy pressure in the nonrelativistic and relativistic regimes.
-- Explored polytropic equations of state and the Lane Emden equation.
-- Implemented numerical integration of the Newtonian white dwarf structure equations.
-- Calculated and compared white dwarf mass and radius relationships.
-- Worked through the derivation and numerical investigation of the Chandrasekhar mass.
-- Implemented the full electron equation of state, including numerical inversion from pressure to energy density.
-- Studied the general relativistic corrections to hydrostatic equilibrium and implemented the Tolman Oppenheimer Volkoff equation.
-- Investigated the effects of electron energy density and relativistic gravity on stellar structure.
-- Produced numerical results corresponding to Figures 1 through 8 of Sagert et al.
-- Explored radial oscillations, equilibrium sequences and the theoretical criteria for stellar stability.
+### White Dwarfs
+
+Derived and implemented electron degeneracy pressure in the nonrelativistic and relativistic regimes.
+
+ Explored polytropic equations of state and the Lane Emden equation.
+
+Implemented numerical integration of the Newtonian white dwarf structure equations.
+
+Calculated and compared white dwarf mass and radius relationships.
+
+ Worked through the derivation and numerical investigation of the Chandrasekhar mass.
+
+Implemented the full electron equation of state, including numerical inversion from pressure to energy density.
+
+Investigated the effects of electron energy density and relativistic gravity on stellar structure.
+
+Explored radial oscillations, equilibrium sequences and the theoretical criteria for stellar stability.
+
+### Pure Neutron Stars
+
+Derived the number density, energy density and pressure of an ideal degenerate neutron Fermi gas.
+
+Investigated the nonrelativistic and ultrarelativistic limits of the neutron equation of state.
+
+Examined the asymptotic behaviour and limitations of the ultrarelativistic stellar model.
+
+Implemented Newtonian and general relativistic neutron star structure models.
+
+Implemented the full relativistic neutron equation of state.
+
+Developed series approximations to address numerical cancellation at small dimensionless Fermi momenta.
+
+Implemented numerical inversion of the equation of state using Brent's method.
+
+Investigated numerical convergence through changes in solver tolerances.
+
+Refined the central pressure sampling around the maximum mass configuration.
+
+Obtained a maximum gravitational mass of approximately 0.710 solar masses for the ideal pure neutron star model.
+
+### Neutron Stars with Protons and Electrons
+
+Reviewed quantum state counting, spin degeneracy and Fermi Dirac statistics.
+
+Derived the chemical potential of an ideal degenerate Fermi gas.
+
+Established the conditions of beta equilibrium and electrical charge neutrality.
+
+Derived an analytical expression for the proton Fermi momentum as a function of the neutron Fermi momentum.
+
+Generalised the fully relativistic Fermi gas expressions to neutrons, protons and electrons.
+
+Identified and derived the correction to Equation (84) required for dimensional consistency in SI units.
 
 ## References and Further Reading
 
