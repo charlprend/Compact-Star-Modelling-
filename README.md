@@ -89,9 +89,41 @@ Generalised the fully relativistic Fermi gas expressions to neutrons, protons an
 
 Identified and derived the correction to Equation (84) required for dimensional consistency in SI units.
 
+Derived the critical pressure for neutron formation through electron capture.
+
+Implemented the combined equation of state for neutrons, protons and electrons in beta equilibrium.
+
+Calculated stellar mass and radius as functions of central pressure.
+
+Implemented relativistic particle number integration to determine global neutron and proton fractions.
+
+Investigated the transition between hydrogen white dwarfs and neutron stars.
+
+Examined the influence of stellar composition on gravitational mass, radius and internal pressure profiles.
+
+Derived the limiting proton fraction in the ultrarelativistic regime.
+
+Reproduced Figures 11 to 15 of Sagert et al.
+
+### Nuclear Interactions
+
+Introduced an empirical model describing nuclear interactions in symmetric nuclear matter.
+
+Derived the average kinetic energy per nucleon at nuclear saturation density.
+
+Investigated the contributions of attractive and repulsive nuclear interactions.
+
+Derived the empirical interaction parameters using nuclear saturation density, binding energy and nuclear incompressibility.
+
+Derived the pressure from the energy per nucleon using thermodynamic relations.
+
+Extended the kinetic energy density to asymmetric nuclear matter using the neutron and proton number densities.
+
+Derived the dependence of kinetic energy density on nuclear asymmetry.
+
 ## References and Further Reading
 
-The primary framework for the current mathematical derivations and computational implementation is Sagert et al., *Compact Stars for Undergraduates*. provided by Charlie Perkins (Newcastle University) 
+The primary framework for the current mathematical derivations and computational implementation is Sagert et al., *Compact Stars for Undergraduates* provided by Charlie Perkins (Newcastle University) 
 
 The additional texts listed below provide supporting theoretical background and further reading for deeper understanding in derivations, and fundamental understanding. This is a selected reading list rather than an exhaustive bibliography. 
 
