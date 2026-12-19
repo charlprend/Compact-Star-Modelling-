@@ -103,8 +103,6 @@ Examined the influence of stellar composition on gravitational mass, radius and 
 
 Derived the limiting proton fraction in the ultrarelativistic regime.
 
-Reproduced Figures 11 to 15 of Sagert et al.
-
 ### Nuclear Interactions
 
 Introduced an empirical model describing nuclear interactions in symmetric nuclear matter.
@@ -120,6 +118,48 @@ Derived the pressure from the energy per nucleon using thermodynamic relations.
 Extended the kinetic energy density to asymmetric nuclear matter using the neutron and proton number densities.
 
 Derived the dependence of kinetic energy density on nuclear asymmetry.
+
+Derived the additional kinetic energy density associated with nuclear asymmetry and its Taylor expansion.
+
+Investigated the physical origin and density dependence of nuclear symmetry energy.
+
+Derived the energy per nucleon and pressure of interacting pure neutron matter.
+
+Implemented the empirical nuclear equation of state, including numerical inversion from pressure to energy density.
+
+Integrated the empirical equation of state with the TOV equations.
+
+Obtained a maximum sampled gravitational mass of approximately 2.792 solar masses with a corresponding radius of 12.44 km.
+
+Compared the empirical nuclear equation of state with that of a free neutron gas.
+
+Investigated the influence of attractive and repulsive nuclear interactions on equation of state stiffness and stellar structure.
+
+Examined the limitations of the empirical model at low and high nuclear densities.
+
+### Skyrme Parameterised Interaction
+
+Introduced the quantum mechanical description of homogeneous nuclear matter using single particle plane waves.
+
+Derived the normalisation and kinetic energy of individual nucleon wavefunctions.
+
+Investigated fermionic antisymmetry, spin and isospin orthogonality and their relationship to the Pauli exclusion principle.
+
+Examined the Hartree–Fock approximation and the origin of direct and exchange contributions.
+
+Separated the proton and neutron contributions to the Hartree–Fock equations.
+
+Investigated spin degeneracy and self interaction cancellation.
+
+Introduced the Skyrme contact interaction and the density dependence of nuclear repulsion.
+
+Applied the sifting property of the Dirac delta function to evaluate the spatial interaction integrals.
+
+Derived the individual proton and neutron energies within the Skyrme Hartree–Fock model.
+
+Established the correction for double counting mutual interactions.
+
+Derived the total Hartree–Fock energy of homogeneous nuclear matter and examined the limiting case of pure neutron matter.
 
 ## References and Further Reading
 
